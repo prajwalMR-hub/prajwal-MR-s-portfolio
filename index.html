@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A nature-inspired portfolio for a curious developer. Explore selected projects, certificates, and things growing in the forest."
+    />
+    <meta name="theme-color" content="#101b15" />
+    <title>Prajwal MR — Growing things for the web</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+    <div class="hero-video-backdrop" aria-hidden="true">
+      <canvas
+        id="heroMotionCanvas"
+        class="hero-video"
+      ></canvas>
+      <div class="hero-video-shade"></div>
+      <canvas id="ambientDepthCanvas" class="ambient-depth-canvas"></canvas>
+      <div class="hero-video-vignette"></div>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Prajwal MR, home">
+        <span class="brand-mark" aria-hidden="true">p<span>.</span></span>
+        <span>Prajwal MR</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#about">The story</a>
+        <a href="#work">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact" class="nav-contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR NEW GROWTH</p>
+          <h1>Rooted in curiosity.<br /><em>Made for the web.</em></h1>
+          <p class="hero-intro">
+            Hey, I’m Prajwal — a developer who loves building thoughtful digital experiences
+            and making the internet feel a little more human.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#about">A little about me <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-line" aria-hidden="true"></span>
+            <span>DESIGN-MINDED DEVELOPER<br />GROWING IN THE PACIFIC NORTHWEST</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-section section-wrap reveal" id="about">
+        <div class="intro-content">
+          <p class="section-overline">A LITTLE ABOUT ME</p>
+          <h2>Good things take <em>root.</em></h2>
+          <div class="intro-columns">
+            <p>
+              I’m a creative developer drawn to the sweet spot between useful and
+              beautiful. I like clean code, curious ideas, and the kind of details
+              that make a product feel alive.
+            </p>
+            <p>
+              When I’m not making things for screens, I’m probably out looking for
+              new trails, collecting ideas, or learning something I didn’t know
+              yesterday. This is my little corner of the internet to share it all.
+            </p>
+          </div>
+          <div class="about-meta">
+            <span><i class="meta-spark">✳</i> CURRENTLY LEARNING <b>Creative coding</b></span>
+            <span><i class="meta-spark">✳</i> BASED IN <b>Portland, Oregon</b></span>
+          </div>
+        </div>
+        <figure class="portrait-card reveal" data-portrait>
+          <div class="portrait-depth">
+            <img class="portrait-image" src="assets/portraits/prajwal-portrait.jpeg" alt="Portrait of Prajwal MR" loading="lazy" />
+            <span class="portrait-sheen" aria-hidden="true"></span>
+            <span class="portrait-orbit" aria-hidden="true"></span>
+            <figcaption class="portrait-caption"><b>PRAJWAL MR</b></figcaption>
+            <span class="portrait-spark portrait-spark-one" aria-hidden="true">✳</span>
+            <span class="portrait-spark portrait-spark-two" aria-hidden="true">✳</span>
+          </div>
+        </figure>
+      </section>
+
+      <section class="work-section section-wrap" id="work">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-kicker"><span>02</span> SELECTED WORK</div>
+            <h2>Things I’ve <em>built.</em></h2>
+          </div>
+            <p>Small projects, made to explore ideas and solve real problems.<br />Take a look around.</p>
+        </div>
+        <div class="project-grid">
+            <article class="project-card reveal" data-tilt>
+              <div class="project-art art-lambo">
+                <span class="art-caption">01 / AUTOMOTIVE SHOWCASE</span>
+                <div class="lambo-window">
+                  <div class="lambo-top"><span>LB / BENGALURU</span><b>EST. 1963</b></div>
+                  <div class="lambo-display">
+                    <span class="lambo-overline">ENGINEERING EXTRAORDINARY</span>
+                    <strong>LAMBORGHINI</strong>
+                    <span class="lambo-location">BENGALURU&nbsp; · &nbsp;INDIA</span>
+                  </div>
+                  <div class="lambo-bottom"><span>EXPLORE THE RANGE</span><b>↗</b></div>
+                </div>
+              </div>
+            <div class="project-info">
+                <div class="project-copy">
+                  <span class="project-kind">WEB EXPERIENCE</span>
+                  <h3>Lamborghini Bengaluru</h3>
+                  <p>A cinematic automotive website concept featuring model highlights and an interactive 3D experience.</p>
+                  <div class="project-tags"><span>HTML & CSS</span><span>JAVASCRIPT</span><span>3D</span></div>
+                </div>
+                <div class="project-links">
+                  <a class="project-action" href="https://heroic-nougat-fe2f0e.netlify.app" target="_blank" rel="noreferrer">LIVE DEMO <span>↗</span></a>
+                  <a class="project-action" href="https://github.com/prajwalMR-hub/LAMBO" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
+                </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-tilt>
+              <div class="project-art art-automata">
+                <span class="art-caption">02 / INTERACTIVE LEARNING TOOL</span>
+                <div class="automata-window">
+                  <div class="automata-top"><span><i></i><i></i><i></i> AUTOMATA LAB</span><b>DFA STUDIO</b></div>
+                  <div class="automata-stage" aria-hidden="true">
+                    <span class="automata-edge edge-one"></span><span class="automata-edge edge-two"></span>
+                    <span class="automata-state state-q0">q0</span><span class="automata-state state-q1">q1</span><span class="automata-state state-q2">q2</span>
+                    <span class="automata-symbol symbol-zero">0</span><span class="automata-symbol symbol-one">1</span>
+                  </div>
+                  <div class="automata-status"><span>INPUT 0110</span><b><i></i> STRING ACCEPTED</b></div>
+              </div>
+            </div>
+            <div class="project-info">
+                <div class="project-copy">
+                  <span class="project-kind">THEORY OF COMPUTATION</span>
+                  <h3>Automata Lab</h3>
+                  <p>Build finite-state machines, simulate input strings, and explore automata conversions.</p>
+                  <div class="project-tags"><span>REACT</span><span>VITE</span><span>VISUALIZATION</span></div>
+                </div>
+                <div class="project-links">
+                  <a class="project-action" href="https://chic-donut-a19aec.netlify.app" target="_blank" rel="noreferrer">LIVE DEMO <span>↗</span></a>
+                  <a class="project-action" href="https://github.com/prajwalMR-hub/TOC-" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
+                </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-tilt>
+              <div class="project-art art-network">
+                <span class="art-caption">03 / COMPUTER NETWORKS</span>
+                <div class="network-window">
+                  <div class="network-top"><span>NETWORK MONITOR</span><b><i></i> DASHBOARD PREVIEW</b></div>
+                  <div class="network-metrics">
+                    <div><span>STATUS</span><b>ONLINE</b></div>
+                    <div><span>LATENCY</span><b>24<small> ms</small></b></div>
+                    <div><span>PACKET LOSS</span><b>0<small>%</small></b></div>
+                  </div>
+                  <div class="network-chart"><span>RESPONSE TIME</span><div class="network-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="project-copy">
+                  <span class="project-kind">COMPUTER NETWORKS MINI PROJECT</span>
+                  <h3>Network Performance Monitor</h3>
+                  <p>A Python desktop app for ping tests, latency and packet-loss charts, test history, and CSV reports.</p>
+                  <div class="project-tags"><span>PYTHON</span><span>CUSTOMTKINTER</span><span>SQLITE</span></div>
+                </div>
+                <div class="project-links">
+                  <a class="project-action" href="https://github.com/prajwalMR-hub/CN-mini-project" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
+                </div>
+            </div>
+          </article>
+        </div>
+          <p class="section-footnote"><span>✳</span> MORE EXPERIMENTS ARE TAKING SHAPE</p>
+      </section>
+
+      <section class="credentials-section" id="certificates">
+        <div class="credentials-inner section-wrap">
+          <div class="section-heading reveal">
+            <div>
+              <div class="section-kicker"><span>03</span> LEARNING & GROWING</div>
+              <h2>Collected <em>curiosity.</em></h2>
+            </div>
+            <p>A few milestones from my learning journey.<br />Select a certificate to view it full size.</p>
+          </div>
+          <div class="certificate-grid">
+            <a class="certificate-card reveal" data-tilt href="assets/certificates/forage-genai-proposal.png" target="_blank" rel="noreferrer" aria-label="View Forage GenAI for Proposal Generation certificate">
+              <span class="certificate-image"><img src="assets/certificates/forage-genai-proposal.png" alt="Forage GenAI for Proposal Generation job simulation certificate" loading="lazy" /><span class="certificate-view">VIEW CERTIFICATE ↗</span></span>
+              <span class="certificate-details"><span class="credential-type">JOB SIMULATION / NOV 2026</span><span class="certificate-title">GenAI for Proposal Generation</span><span class="certificate-provider">Forage · EAB</span></span>
+            </a>
+            <a class="certificate-card reveal" data-tilt href="assets/certificates/forage-tata-genai-data-analytics.png" target="_blank" rel="noreferrer" aria-label="View Forage Tata GenAI Powered Data Analytics certificate">
+              <span class="certificate-image"><img src="assets/certificates/forage-tata-genai-data-analytics.png" alt="Forage Tata GenAI Powered Data Analytics job simulation certificate" loading="lazy" /><span class="certificate-view">VIEW CERTIFICATE ↗</span></span>
+              <span class="certificate-details"><span class="credential-type">JOB SIMULATION / NOV 2026</span><span class="certificate-title">GenAI Powered Data Analytics</span><span class="certificate-provider">Forage · Tata</span></span>
+            </a>
+            <a class="certificate-card reveal" data-tilt href="assets/certificates/simplilearn-java-servlet-jsp.png" target="_blank" rel="noreferrer" aria-label="View Java Servlet Basics and JSP 101 certificate">
+              <span class="certificate-image"><img src="assets/certificates/simplilearn-java-servlet-jsp.png" alt="Simplilearn certificate for Java Servlet Basics and JSP 101" loading="lazy" /><span class="certificate-view">VIEW CERTIFICATE ↗</span></span>
+              <span class="certificate-details"><span class="credential-type">COURSE / MAY 2026</span><span class="certificate-title">Java Servlet Basics and JSP 101</span><span class="certificate-provider">Simplilearn SkillUp</span></span>
+            </a>
+            <a class="certificate-card reveal" data-tilt href="assets/certificates/learntube-java-basic-assessment.jpeg" target="_blank" rel="noreferrer" aria-label="View Java Basic Assessment certificate">
+              <span class="certificate-image"><img src="assets/certificates/learntube-java-basic-assessment.jpeg" alt="LearnTube.ai certificate for completing the Java Basic Assessment" loading="lazy" /><span class="certificate-view">VIEW CERTIFICATE ↗</span></span>
+              <span class="certificate-details"><span class="credential-type">ASSESSMENT / APR 2026</span><span class="certificate-title">Java Basic Assessment</span><span class="certificate-provider">LearnTube.ai</span></span>
+            </a>
+            <a class="certificate-card reveal" data-tilt href="assets/certificates/edupyramids-python-training.png" target="_blank" rel="noreferrer" aria-label="View Python 3.4.3 Training certificate">
+              <span class="certificate-image"><img src="assets/certificates/edupyramids-python-training.png" alt="EduPyramids certificate for Python 3.4.3 Training" loading="lazy" /><span class="certificate-view">VIEW CERTIFICATE ↗</span></span>
+              <span class="certificate-details"><span class="credential-type">TRAINING / OCT 2026</span><span class="certificate-title">Python 3.4.3 Training</span><span class="certificate-provider">EduPyramids · IIT Bombay</span></span>
+            </a>
+          </div>
+          <p class="certificate-hint"><span>↳</span> Click any certificate to open the full-size image.</p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-inner section-wrap reveal">
+          <p class="section-overline">HAVE A GOOD IDEA?</p>
+          <h2>Let’s make something<br /><em>worth wandering into.</em></h2>
+          <a
+            class="button button-light"
+            href="mailto:prajwal1536@gmail.com?subject=Portfolio%20inquiry&amp;body=Hi%20Prajwal%2C%0A%0A"
+          >Say hello <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">p<span>.</span></span><span>Prajwal MR</span></a>
+      <span>MADE WITH CARE & A LITTLE MOSS <i>✳</i> © <span id="year">2026</span></span>
+      <div class="footer-links">
+        <a href="https://github.com/prajwalMR-hub" target="_blank" rel="noreferrer">GITHUB ↗</a>
+        <a href="https://www.linkedin.com/in/prajwal-mr-8aa738452/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+        <a href="#home">BACK TO TOP ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
